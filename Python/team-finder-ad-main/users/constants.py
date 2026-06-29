@@ -1,0 +1,29 @@
+AVATAR_UPLOAD_TO = "avatars/"
+AVATAR_SIZE = 200
+AVATAR_FONT_MAX_RATIO = 0.55
+AVATAR_TEXT_COLOR = (255, 255, 255)
+AVATAR_TEXT_Y_OFFSET_RATIO = 0.04
+
+COLOR_STEEL_BLUE = (91, 141, 184)
+COLOR_SAGE = (120, 154, 130)
+COLOR_TAN = (176, 137, 104)
+COLOR_LAVENDER = (142, 123, 165)
+COLOR_TEAL = (107, 155, 143)
+COLOR_ROSE = (184, 123, 128)
+
+AVATAR_BACKGROUND_COLORS = (
+    COLOR_STEEL_BLUE,
+    COLOR_SAGE,
+    COLOR_TAN,
+    COLOR_LAVENDER,
+    COLOR_TEAL,
+    COLOR_ROSE,
+)
+
+PHONE_DIGITS_COUNT = 10
+
+FONT_PATHS = (
+    "/System/Library/Fonts/Helvetica.ttc",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "/usr/share/fonts/TTF/DejaVuSans-Bold.ttf",
+)

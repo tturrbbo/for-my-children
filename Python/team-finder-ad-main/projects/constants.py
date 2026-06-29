@@ -1,0 +1,14 @@
+STATUS_OPEN = "open"
+STATUS_CLOSED = "closed"
+
+PROJECT_STATUS_CHOICES = [
+    (STATUS_OPEN, "Open"),
+    (STATUS_CLOSED, "Closed"),
+]
+
+PROJECT_STATUS_FORM_CHOICES = [
+    (STATUS_OPEN, "Открыт"),
+    (STATUS_CLOSED, "Закрыт"),
+]
+
+SKILL_AUTOCOMPLETE_LIMIT = 10

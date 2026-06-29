@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Блогикум</title>
+  <link rel="stylesheet" href="{% static 'bootstrap.min.css' %}">
+  <link rel="shortcut icon" href="{% static 'fav/favicon.ico' %}" type="image/x-icon">
+</head>
+
+<body>
+  <header class="bg-primary text-white p-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <h1 class="h3">Блогикум</h1>
+      <nav>
+        <a href="{% url 'blog:index' %}" class="text-white me-3">Лента записей</a>
+        <a href="{% url 'pages:about' %}" class="text-white me-3">О проекте</a>
+        <a href="{% url 'pages:rules' %}" class="text-white">Наши правила</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container my-4">
+    <h1 class="mb-4">Лента записей</h1>
+    {% for post in posts %}
+    <div class="mb-4 p-3 border rounded">
+      <ul class="list-unstyled">
+        <li>Место: {{ post.location }}</li>
+        <li>Дата: {{ post.date }}</li>
+        <li>Категория: <a href="{% url 'blog:category_posts' post.category %}">{{ post.category }}</a></li>
+      </ul>
+      <p>{{ post.text|truncatechars:100 }}</p>
+      <a href="{% url 'blog:post_detail' post.id %}" class="btn btn-primary">Читать полный текст</a>
+    </div>
+    {% endfor %}
+  </main>
+  <footer class="bg-light py-3 mt-5">
+    <div class="container text-center">
+      <p>© Блогикум</p>
+    </div>
+  </footer>
+</body>
+
+</html>
